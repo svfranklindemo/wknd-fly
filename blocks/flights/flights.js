@@ -4,13 +4,13 @@ import { readBlockConfig } from '../../scripts/aem.js';
 import { dispatchCustomEvent } from '../../scripts/custom-events.js';
 
 const AUTHOR_GRAPHQL_BASE_For_Search = 'https://author-p189874-e1977911.adobeaemcloud.com/graphql/execute.json/wknd-fly/flight-details-list-with-path';
-const PUBLISH_GRAPHQL_BASE_For_Search = 'https://275323-918sangriatortoise.adobeioruntime.net/api/v1/web/dx-excshell-1/flight-details-list';
+const PUBLISH_GRAPHQL_BASE_For_Search = 'https://275323-edssitestatus-stage.adobeioruntime.net/api/v1/web/adobe-io-eds/flight-details-list';
 
 const AUTHOR_GRAPHQL_BASE_For_Destination = 'https://author-p189874-e1977911.adobeaemcloud.com/graphql/execute.json/wknd-fly/flight-details-list-for-destination-page-with-path';
-const PUBLISH_GRAPHQL_BASE_For_Destination = 'https://275323-918sangriatortoise.adobeioruntime.net/api/v1/web/dx-excshell-1/flight-details-list';
+const PUBLISH_GRAPHQL_BASE_For_Destination = 'https://275323-edssitestatus-stage.adobeioruntime.net/api/v1/web/adobe-io-eds/flight-details-list';
 
 const AUTHOR_GRAPHQL_BASE_For_Dropdown = 'https://author-p189874-e1977911.adobeaemcloud.com/graphql/execute.json/wknd-fly/flight-source-dropdown';
-const PUBLISH_GRAPHQL_BASE_For_Dropdown = 'https://275323-918sangriatortoise.adobeioruntime.net/api/v1/web/dx-excshell-1/flight-source-dropdown';
+const PUBLISH_GRAPHQL_BASE_For_Dropdown = 'https://275323-edssitestatus-stage.adobeioruntime.net/api/v1/web/adobe-io-eds/flight-source-dropdown';
 
 const DEFAULT_FLIGHT_LIST_CONTENT_FRAGMENT_PATH = '/content/dam/wknd-fly/en/fragments/flight-details';
 

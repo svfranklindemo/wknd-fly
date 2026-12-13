@@ -5,7 +5,7 @@ import { isAuthorEnvironment } from '../../scripts/scripts.js';
 import { getPathDetails } from '../../scripts/utils.js';
 
 const AUTHOR_GRAPHQL_BASE_For_Dropdown = 'https://author-p189874-e1977911.adobeaemcloud.com/graphql/execute.json/wknd-fly/flight-source-dropdown';
-const PUBLISH_GRAPHQL_BASE_For_Dropdown = 'https://275323-918sangriatortoise.adobeioruntime.net/api/v1/web/dx-excshell-1/flight-source-dropdown';
+const PUBLISH_GRAPHQL_BASE_For_Dropdown = 'https://275323-edssitestatus-stage.adobeioruntime.net/api/v1/web/adobe-io-eds/flight-source-dropdown';
 
 // Sample airport data
 const FALLBACK_AIRPORTS = [
